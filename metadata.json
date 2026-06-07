@@ -1,0 +1,6 @@
+{
+  "name": "Autonomous Agent Workspace",
+  "description": "An interactive background-running autonomous agent template with virtual workspace file viewer, OpenAI/Kimi/Genspark configurable integrations, and scheduled job logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
